@@ -1,0 +1,24 @@
+============================================
+ AUDITORIA DE PERMISOS 
+============================================
+
+--- Usuario y grupo ---
+[OK]  Usuario existe
+[OK]  Grupo existe
+
+--- Permisos ---
+[OK]  /opt/deploy-app/scripts -> 750
+[OK]  /opt/deploy-app/logs -> 770
+[OK]  /opt/deploy-app/config -> 750
+
+--- Pruebas funcionales ---
+[OK]  Puede leer config
+[OK]  NO puede modificar config
+[OK]  Puede escribir logs
+
+--- sudo ---
+[OK]  Sin privilegios sudo
+
+============================================
+Auditoria finalizada
+============================================
